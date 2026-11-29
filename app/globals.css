@@ -1,26 +1,87 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Breakpoints match the original Bootstrap grid */
+  --breakpoint-sm: 36rem; /* 576px */
+  --breakpoint-md: 48rem; /* 768px */
+  --breakpoint-lg: 62rem; /* 992px */
+  --breakpoint-xl: 75rem; /* 1200px */
+  --breakpoint-2xl: 87.5rem; /* 1400px */
+
+  --font-sans: var(--font-roboto), system-ui, -apple-system, "Segoe UI",
+    "Helvetica Neue", Arial, sans-serif;
+  --font-heading: var(--font-raleway), sans-serif;
+  --font-nav: var(--font-poppins), sans-serif;
+
+  --color-default: #394757;
+  --color-heading: #183152;
+  --color-accent: #c33948;
+  --color-light: #f7f9fc;
+  --color-nav: #e9f0f7;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Same widths as Bootstrap's .container */
+@utility container-bs {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 0.75rem;
+  @media (min-width: 36rem) {
+    max-width: 540px;
+  }
+  @media (min-width: 48rem) {
+    max-width: 720px;
+  }
+  @media (min-width: 62rem) {
+    max-width: 960px;
+  }
+  @media (min-width: 75rem) {
+    max-width: 1140px;
+  }
+  @media (min-width: 87.5rem) {
+    max-width: 1320px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Plain (unlayered) CSS beats Tailwind utilities, so base element
+   styles live as classes in layout.tsx / page.tsx instead of here. */
+section {
+  scroll-margin-top: 66px;
+}
+
+@media (min-width: 75rem) {
+  section {
+    scroll-margin-top: 90px;
+  }
+}
+
+/* Reveal-on-scroll (replacement for AOS) */
+[data-reveal] {
+  opacity: 0;
+  transition:
+    opacity 0.6s ease-in-out,
+    transform 0.6s ease-in-out;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+[data-reveal="fade-up"] {
+  transform: translateY(100px);
+}
+[data-reveal="fade-right"] {
+  transform: translateX(-100px);
+}
+[data-reveal="fade-left"] {
+  transform: translateX(100px);
+}
+[data-reveal="zoom-in"] {
+  transform: scale(0.6);
+}
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
