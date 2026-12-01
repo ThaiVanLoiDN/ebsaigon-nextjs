@@ -1,5 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Poppins, Raleway, Roboto } from "next/font/google";
+import Footer from "./components/Footer";
+import Header from "./components/Header";
+import ScrollTop from "./components/ScrollTop";
 import "./globals.css";
 
 const roboto = Roboto({
@@ -31,7 +34,7 @@ const OG_IMAGE = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ebsaigon.com"),
-  title: TITLE,
+  title: { default: TITLE, template: "%s | EBS Sài Gòn" },
   description:
     "EBS Sài Gòn: tư vấn du học Mỹ, Canada, Úc; apply học bổng các nước; dạy IELTS, TOEFL, PTE và hỗ trợ hồ sơ visa. Lộ trình 1:1 tại TP.HCM. Hotline 0987.765.646.",
   keywords: [
@@ -98,8 +101,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="vi"
       className={`${roboto.variable} ${poppins.variable} ${raleway.variable} scroll-smooth`}
+      // Lets Next.js turn smooth scrolling off while it jumps to the top on navigation.
+      data-scroll-behavior="smooth"
     >
-      <body className="bg-white font-sans text-base leading-normal text-default antialiased">{children}</body>
+      <body className="bg-white font-sans text-base leading-normal text-default antialiased">
+        <Header />
+        {children}
+        <Footer />
+        <ScrollTop />
+      </body>
     </html>
   );
 }

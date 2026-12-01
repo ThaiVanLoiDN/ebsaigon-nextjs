@@ -1,0 +1,65 @@
+name: Deploy
+
+# Builds with the Vercel CLI on GitHub Actions and uploads the result (no Vercel Git integration needed).
+# Push to master runs CI (lint, build) first and deploys to production only if it passes;
+# a pull request gets a preview deployment right away (ci.yml checks the pull request on its own).
+# Secrets: VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID.
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+concurrency:
+  group: deploy-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+  VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+  VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+  TARGET: ${{ github.event_name == 'push' && 'production' || 'preview' }}
+  PROD_FLAG: ${{ github.event_name == 'push' && '--prod' || '' }}
+  NEXT_TELEMETRY_DISABLED: 1
+
+jobs:
+  ci:
+    name: CI
+    if: github.event_name == 'push'
+    uses: ./.github/workflows/ci.yml
+
+  deploy:
+    name: Deploy to Vercel (${{ github.event_name == 'push' && 'production' || 'preview' }})
+    needs: ci
+    # CI is skipped on pull requests, so run unless it failed or was cancelled.
+    if: ${{ !failure() && !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          cache: pnpm
+
+      - name: Install Vercel CLI
+        run: npm install --global vercel@65.14.0
+
+      - name: Pull Vercel project settings and env vars
+        run: vercel pull --yes --environment=$TARGET --token=$VERCEL_TOKEN
+
+      - name: Build
+        run: vercel build $PROD_FLAG --token=$VERCEL_TOKEN
+
+      - name: Deploy
+        run: vercel deploy --prebuilt --archive=tgz $PROD_FLAG --token=$VERCEL_TOKEN >> $GITHUB_STEP_SUMMARY

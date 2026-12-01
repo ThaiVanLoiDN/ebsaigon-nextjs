@@ -1,16 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
 import {
-  BsAward,
+  BsArrowRight,
   BsBuildings,
-  BsGlobeAmericas,
-  BsJournalText,
   BsMortarboardFill,
-  BsPassport,
+  BsPatchCheckFill,
 } from "react-icons/bs";
-import Header from "./components/Header";
+import { getLatestPosts } from "@/lib/posts";
+import { SERVICES } from "@/lib/site";
+import PostCard from "./components/PostCard";
 import Reveal from "./components/Reveal";
-import ScrollTop from "./components/ScrollTop";
 import UniversityMap from "./components/UniversityMap";
 
 const SITE = "https://ebsaigon.com/";
@@ -84,29 +83,6 @@ const STATS = [
   { value: "3", label: "Quốc gia trọng điểm" },
 ];
 
-const SERVICES = [
-  {
-    icon: BsGlobeAmericas,
-    title: "Tư vấn du học Mỹ - Canada - Úc",
-    text: "Chọn quốc gia, trường và ngành hợp với năng lực, ngân sách và định hướng nghề nghiệp; lên lộ trình hồ sơ cho từng kỳ nhập học.",
-  },
-  {
-    icon: BsAward,
-    title: "Apply học bổng các nước",
-    text: "Tìm học bổng của trường và chính phủ, góp ý bài luận, thư giới thiệu và luyện phỏng vấn để hồ sơ nổi bật.",
-  },
-  {
-    icon: BsJournalText,
-    title: "Dạy IELTS - TOEFL - PTE",
-    text: "Lớp nhỏ hoặc kèm 1:1, bám sát dạng đề, xếp lịch học theo hạn nộp hồ sơ để có điểm đầu vào đúng lúc.",
-  },
-  {
-    icon: BsPassport,
-    title: "Visa Mỹ - Canada - Úc",
-    text: "Hướng dẫn chuẩn bị giấy tờ, chứng minh tài chính và luyện phỏng vấn để nộp visa đầy đủ, tự tin.",
-  },
-];
-
 const US_SCHOOLS = [
   "UIC (Chicago)",
   "Highline College (Washington)",
@@ -141,14 +117,14 @@ const btnPrimary =
   "inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-7 py-[13px] text-[0.95rem] font-semibold text-white transition-all duration-300";
 
 export default function Home() {
+  const latestPosts = getLatestPosts(6);
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-
-      <Header />
 
       <main>
         {/* Hero */}
@@ -168,6 +144,16 @@ export default function Home() {
                   Từ buổi học IELTS đầu tiên đến ngày nhận visa: EBS giúp bạn
                   chọn trường, săn học bổng, đạt điểm tiếng Anh và hoàn thiện
                   hồ sơ visa, tất cả trong một lộ trình.
+                </p>
+
+                <p className="mb-7 inline-flex items-start gap-2.5 rounded-lg border-l-4 border-accent bg-white px-4 py-3 text-left text-[0.95rem] font-semibold text-heading shadow-[0_4px_20px_rgba(0,0,0,0.06)]">
+                  <BsPatchCheckFill
+                    aria-hidden="true"
+                    className="mt-0.5 shrink-0 text-lg text-accent"
+                  />
+                  <span>
+                    EBS là đối tác đăng ký thi IELTS của IDP và British Council
+                  </span>
                 </p>
 
                 <div className="mb-8 flex flex-wrap items-center justify-center gap-[15px] rounded-xl bg-white px-6 py-[18px] shadow-[0_4px_20px_rgba(0,0,0,0.06)] sm:flex-nowrap sm:gap-0">
@@ -190,7 +176,7 @@ export default function Home() {
 
                 <div className="flex flex-wrap justify-center gap-3 lg:justify-start">
                   <a
-                    href="#lien-he"
+                    href="/lien-he"
                     title="Liên hệ tư vấn với EBS"
                     className={`${btnPrimary} w-full hover:-translate-y-[3px] hover:bg-accent/85 hover:shadow-[0_8px_25px_rgb(195_57_72/0.45)] sm:w-auto`}
                   >
@@ -213,7 +199,7 @@ export default function Home() {
                     alt="Khuôn viên trường đại học tại Mỹ - tư vấn du học cùng EBS"
                     width={1920}
                     height={1080}
-                    priority
+                    preload
                     sizes="(min-width: 992px) 50vw, 85vw"
                     className="h-[350px] w-full rounded-[20px] object-cover shadow-[0_25px_60px_rgba(0,0,0,0.18)] lg:h-[400px] xl:h-[480px]"
                   />
@@ -401,7 +387,7 @@ export default function Home() {
 
                   <div className="mt-6 flex flex-wrap gap-4">
                     <a
-                      href="#lien-he"
+                      href="/lien-he"
                       title="Liên hệ tư vấn với EBS"
                       className={`${btnPrimary} px-8 py-3.5 hover:bg-[#a6303d] hover:shadow-[0_8px_20px_rgb(195_57_72/0.4)]`}
                     >
@@ -413,88 +399,39 @@ export default function Home() {
             </div>
           </div>
         </section>
-      </main>
 
-      {/* Footer */}
-      <footer
-        id="lien-he"
-        className="relative bg-heading pb-[50px] text-sm text-white"
-      >
-        <div className="container-bs border-t border-white/10 pt-[50px]">
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-[5fr_3fr_5fr]">
-            <div className="md:col-span-2 lg:col-span-1">
-              <Link
-                href="/"
-                className="mb-6 flex items-center"
-                title="Trang chủ EBS"
-              >
-                <Image
-                  src="/assets/img/logo.png"
-                  alt="Logo EBS Sài Gòn"
-                  width={40}
-                  height={40}
-                  className="mr-1.5 h-auto max-h-10 w-auto"
-                />
-              </Link>
-              <p className="mb-4 font-heading">
-                EBS Sài Gòn đồng hành cùng học viên Việt Nam trên hành trình du
-                học Mỹ, Canada, Úc: từ luyện thi tiếng Anh, săn học bổng đến
-                khi nhận visa.
+        {/* Bài viết mới nhất */}
+        <section id="bai-viet" className="overflow-clip bg-light py-[60px]">
+          <Reveal className="container-bs" delay={100}>
+            <div className="pb-[60px] text-center">
+              <h2 className="relative mb-5 pb-5 font-heading text-[32px] font-bold text-heading before:absolute before:inset-x-0 before:bottom-px before:mx-auto before:h-px before:w-40 before:bg-default/40 after:absolute after:inset-x-0 after:bottom-0 after:mx-auto after:h-[3px] after:w-[60px] after:bg-accent">
+                Bài viết mới nhất
+              </h2>
+              <p className="mx-auto max-w-3xl">
+                Kinh nghiệm du học, học bổng, luyện thi và visa được đội ngũ EBS
+                chia sẻ từ thực tế đồng hành cùng học viên.
               </p>
             </div>
 
-            <div className="text-center md:text-left">
-              <h4 className="relative pb-3 font-heading text-base font-bold text-white">
-                Dịch vụ
-              </h4>
-              <ul className="space-y-1.5">
-                {SERVICES.map((s) => (
-                  <li key={s.title}>
-                    <a
-                      href="#dich-vu"
-                      className="transition-colors hover:text-accent"
-                    >
-                      {s.title}
-                    </a>
-                  </li>
-                ))}
-              </ul>
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {latestPosts.map((post) => (
+                <PostCard key={post.slug} post={post} />
+              ))}
             </div>
 
-            <div className="text-center md:text-left">
-              <h4 className="relative pb-3 font-heading text-base font-bold text-white">
-                Liên hệ
-              </h4>
-              <address className="not-italic [&_a]:transition-colors [&_a]:hover:text-accent [&_p]:mb-1.5">
-                <p>
-                  <strong>Website:</strong>{" "}
-                  <a href="https://ebsaigon.com/">ebsaigon.com</a>
-                </p>
-                <p>
-                  <strong>Hotline:</strong>{" "}
-                  <a href="tel:+84987765646">0987.765.646</a>
-                </p>
-                <p>
-                  <strong>Email:</strong>{" "}
-                  <a href="mailto:saigonewyork@gmail.com">
-                    saigonewyork@gmail.com
-                  </a>
-                </p>
-                <p>
-                  <strong>Địa chỉ:</strong>{" "}
-                  <span>
-                    B5.44 Tòa nhà Charmington La Pointe, 181 Cao Thắng,
-                    <br />
-                    Phường Hòa Hưng, TP. Hồ Chí Minh
-                  </span>
-                </p>
-              </address>
+            <div className="mt-10 text-center">
+              <Link
+                href="/bai-viet"
+                className="inline-flex items-center gap-2 rounded-lg border-2 border-accent px-8 py-3 text-[0.95rem] font-semibold text-accent transition-all duration-300 hover:bg-accent hover:text-white"
+              >
+                Xem tất cả bài viết <BsArrowRight />
+              </Link>
             </div>
-          </div>
-        </div>
-      </footer>
+          </Reveal>
+        </section>
+      </main>
 
-      <ScrollTop />
+
     </>
   );
 }
