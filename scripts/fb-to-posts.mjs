@@ -18,6 +18,10 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dataPath = path.join(root, "content/raw_posts/data.json");
 const outDir = path.join(root, "content/posts");
 const FALLBACK_COVER = "/assets/img/thumbnail.webp";
+// Same value as IMAGE_CDN in lib/site.ts. Images are downloaded to public/assets/img/blog/
+// and uploaded there by hand (same folder layout) before the posts are deployed.
+const IMAGE_CDN = "https://ik.imagekit.io/thaivanloidn";
+const toCdn = (src) => src.replace(/^\/assets\/img\/blog\//, `${IMAGE_CDN}/blog/`);
 const force = process.argv.includes("--force");
 
 // Topics (visa, học bổng, luyện thi) win in that order when mentioned at all; otherwise
@@ -124,7 +128,7 @@ for (const p of posts) {
   }
 
   const lines = cleanLines(p.content);
-  const images = p.localImages || [];
+  const images = (p.localImages || []).map(toCdn);
   const title = makeTitle(lines, date);
   const cat = category(lines.join("\n"));
   counts[cat] = (counts[cat] || 0) + 1;

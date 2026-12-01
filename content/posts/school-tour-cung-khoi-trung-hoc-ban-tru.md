@@ -3,7 +3,7 @@ title: "School Tour cùng khối trung học bán trú và nội trú tại Mỹ
 description: "School Tour cùng khối trung học bán trú và nội trú tại Mỹ cùng Team du học nhé Hồ sơ nhanh gọn, học phí tốt vừa khả năng phụ huynh, các trường Top theo đánh…"
 date: 2023-03-21
 category: du-hoc-my
-cover: /assets/img/blog/school-tour-cung-khoi-trung-hoc-ban-tru/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/school-tour-cung-khoi-trung-hoc-ban-tru/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02F5gKQBCeTXpY94caTjCScvQoyGobuEihLieD23hpXNuLEKJJvBwpdeXSMBiLia7Yl"
 fbId: "691539872974783"
 ---
@@ -18,8 +18,8 @@ Fly with us🇺🇸🇦🇺🇨🇦🇻🇳
 
 🎯🥅☎️ 0987 765 646
 
-![School Tour cùng khối trung học bán trú và nội trú tại Mỹ cùng Team du học nhé - ảnh 2](/assets/img/blog/school-tour-cung-khoi-trung-hoc-ban-tru/2.webp)
+![School Tour cùng khối trung học bán trú và nội trú tại Mỹ cùng Team du học nhé - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/school-tour-cung-khoi-trung-hoc-ban-tru/2.webp)
 
-![School Tour cùng khối trung học bán trú và nội trú tại Mỹ cùng Team du học nhé - ảnh 3](/assets/img/blog/school-tour-cung-khoi-trung-hoc-ban-tru/3.webp)
+![School Tour cùng khối trung học bán trú và nội trú tại Mỹ cùng Team du học nhé - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/school-tour-cung-khoi-trung-hoc-ban-tru/3.webp)
 
-![School Tour cùng khối trung học bán trú và nội trú tại Mỹ cùng Team du học nhé - ảnh 4](/assets/img/blog/school-tour-cung-khoi-trung-hoc-ban-tru/4.webp)
+![School Tour cùng khối trung học bán trú và nội trú tại Mỹ cùng Team du học nhé - ảnh 4](https://ik.imagekit.io/thaivanloidn/blog/school-tour-cung-khoi-trung-hoc-ban-tru/4.webp)

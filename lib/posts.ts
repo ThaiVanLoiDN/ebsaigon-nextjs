@@ -13,8 +13,18 @@ export type Post = {
   date: string; // YYYY-MM-DD
   category: Category;
   cover: string;
+  thumb: string; // small cover for post cards; falls back to cover
   html: string;
 };
+
+// …/blog/<slug>/1.webp -> …/blog/<slug>/thumb.webp. Every blog folder has a thumb.webp
+// (scripts/fb-download-images.mjs makes it); other covers, like the site thumbnail, are
+// used as they are.
+function thumbFor(cover: string) {
+  return /\/blog\/[^/]+\/[^/]+\.webp$/.test(cover)
+    ? cover.replace(/\/[^/]+$/, "/thumb.webp")
+    : cover;
+}
 
 function loadPosts(): Post[] {
   // Synchronous reads keep every page prerenderable with Cache Components.
@@ -47,6 +57,7 @@ function loadPosts(): Post[] {
           : String(data.date),
       category,
       cover: data.cover,
+      thumb: thumbFor(data.cover),
       html: marked.parse(content, { async: false }),
     };
   });

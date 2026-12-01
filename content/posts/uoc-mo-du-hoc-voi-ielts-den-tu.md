@@ -3,7 +3,7 @@ title: "Ước mơ du học với IELTS đến từ đâu?"
 description: "Ước mơ du học với IELTS đến từ đâu? Khi còn học tại việt nam bạn bè hay đặc biệt danh là \" Ròm\", với thân hình mảnh khảnh, giọng nói trong vắt, ánh mắt có gì…"
 date: 2020-07-09
 category: visa
-cover: /assets/img/blog/uoc-mo-du-hoc-voi-ielts-den-tu/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/uoc-mo-du-hoc-voi-ielts-den-tu/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02V2vfRBRjWwdiK4Ndg4VxnYe2NnVCFvZsRAcruWMZyXYcSsYPrrcNmYoCQyJMhoYKl"
 fbId: "154647819488653"
 ---
@@ -20,6 +20,6 @@ Sau khi apply lớp 10 tại Wisconsin, em được học bổng 50%. Thật s�
 
 Mọi chi tiết liên hệ Mrs. Hương Kate: 096 281 2727
 
-![Ước mơ du học với IELTS đến từ đâu? - ảnh 2](/assets/img/blog/uoc-mo-du-hoc-voi-ielts-den-tu/2.webp)
+![Ước mơ du học với IELTS đến từ đâu? - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/uoc-mo-du-hoc-voi-ielts-den-tu/2.webp)
 
-![Ước mơ du học với IELTS đến từ đâu? - ảnh 3](/assets/img/blog/uoc-mo-du-hoc-voi-ielts-den-tu/3.webp)
+![Ước mơ du học với IELTS đến từ đâu? - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/uoc-mo-du-hoc-voi-ielts-den-tu/3.webp)

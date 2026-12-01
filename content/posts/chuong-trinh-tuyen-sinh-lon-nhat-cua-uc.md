@@ -3,7 +3,7 @@ title: "Chương trình tuyển sinh lớn nhất của Úc với nhiều trư�
 description: "Chương trình tuyển sinh lớn nhất của Úc với nhiều trường Đại học danh tiếng như La Trobe, Deakin, RMIT, Western Australia...với học bổng cũng cực kỳ nhiều…"
 date: 2023-10-12
 category: hoc-bong
-cover: /assets/img/blog/chuong-trinh-tuyen-sinh-lon-nhat-cua-uc/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/chuong-trinh-tuyen-sinh-lon-nhat-cua-uc/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0fzJzcHjaN9R5JpyZNPHzrKGNNnAcpEMEEvsLwFcZdvSUqZtHhCvfgjjDPvaSrBfml"
 fbId: "833500622112040"
 ---
@@ -16,8 +16,8 @@ Chương trình tuyển sinh lớn nhất của Úc🇦🇺 với nhiều trư�
 
 \# duhocUc # du\_hoc\_Uc #studyinAustralia
 
-![Chương trình tuyển sinh lớn nhất của Úc với nhiều trường Đại học danh tiếng như La Trobe… - ảnh 2](/assets/img/blog/chuong-trinh-tuyen-sinh-lon-nhat-cua-uc/2.webp)
+![Chương trình tuyển sinh lớn nhất của Úc với nhiều trường Đại học danh tiếng như La Trobe… - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/chuong-trinh-tuyen-sinh-lon-nhat-cua-uc/2.webp)
 
-![Chương trình tuyển sinh lớn nhất của Úc với nhiều trường Đại học danh tiếng như La Trobe… - ảnh 3](/assets/img/blog/chuong-trinh-tuyen-sinh-lon-nhat-cua-uc/3.webp)
+![Chương trình tuyển sinh lớn nhất của Úc với nhiều trường Đại học danh tiếng như La Trobe… - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/chuong-trinh-tuyen-sinh-lon-nhat-cua-uc/3.webp)
 
-![Chương trình tuyển sinh lớn nhất của Úc với nhiều trường Đại học danh tiếng như La Trobe… - ảnh 4](/assets/img/blog/chuong-trinh-tuyen-sinh-lon-nhat-cua-uc/4.webp)
+![Chương trình tuyển sinh lớn nhất của Úc với nhiều trường Đại học danh tiếng như La Trobe… - ảnh 4](https://ik.imagekit.io/thaivanloidn/blog/chuong-trinh-tuyen-sinh-lon-nhat-cua-uc/4.webp)

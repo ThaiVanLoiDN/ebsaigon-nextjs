@@ -3,7 +3,7 @@ title: "BÍ QUYẾT ĐẬU VISA MỸ NĂM 2023” cùng Du học EBS"
 description: "BÍ QUYẾT ĐẬU VISA MỸ NĂM 2023” cùng Du học EBS Bạn có biết: Mỗi năm có rất nhiều sinh viên trượt Visa du học F1 để đến Mỹ Không thể đăng ký học vào trường khác…"
 date: 2022-12-02
 category: visa
-cover: /assets/img/blog/bi-quyet-dau-visa-my-nam-2023-cung/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/bi-quyet-dau-visa-my-nam-2023-cung/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0oBGvA5K6swPMMwVhZLSmSetSiNN4oRKF9BayR8xxnLbm4LwQVxB7ZbU6KAVcH1Ukl"
 fbId: "595913079204130"
 ---

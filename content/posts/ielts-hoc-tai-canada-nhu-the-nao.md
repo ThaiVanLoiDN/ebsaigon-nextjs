@@ -3,7 +3,7 @@ title: "IELTS học tại canada như thế nào?"
 description: "IELTS học tại canada như thế nào? Hiện Lambton College có 3 campus tại Toronto, Sarnia và Mississauga, trong đó Toronto là 1 trong những thành phố lớn ở Canada…"
 date: 2020-04-28
 category: visa
-cover: /assets/img/blog/ielts-hoc-tai-canada-nhu-the-nao/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/ielts-hoc-tai-canada-nhu-the-nao/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02QLEB7tDPY8VfazUQkZyQeWE7nWYouHqsWyUbUES81RHZ4tAq8xYE94TSkbN7NSPUl"
 fbId: "132110388409063"
 ---
@@ -30,6 +30,6 @@ Hiện Lambton College có 3 campus tại Toronto, Sarnia và Mississauga, trong
 
 \- Cam kết nhận LOA trong vòng 48h kể từ thời điểm submit hồ sơ. Vui lòng liên hệ: 036 456 0927 để biết thông tin chi tiết.
 
-![IELTS học tại canada như thế nào? - ảnh 2](/assets/img/blog/ielts-hoc-tai-canada-nhu-the-nao/2.webp)
+![IELTS học tại canada như thế nào? - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/ielts-hoc-tai-canada-nhu-the-nao/2.webp)
 
-![IELTS học tại canada như thế nào? - ảnh 3](/assets/img/blog/ielts-hoc-tai-canada-nhu-the-nao/3.webp)
+![IELTS học tại canada như thế nào? - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/ielts-hoc-tai-canada-nhu-the-nao/3.webp)

@@ -3,7 +3,7 @@ title: "Giáo dục bắt buộc từ nhiều bên như bản thân, gia đình,
 description: "Giáo dục bắt buộc từ nhiều bên như bản thân, gia đình, xã hội. Vì vây, sự học được coi là suốt đời và được quan tâm nhất hiện nay và coi như là xu hướng của sự…"
 date: 2023-11-03
 category: du-hoc-my
-cover: /assets/img/blog/giao-duc-bat-buoc-tu-nhieu-ben-nhu/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/giao-duc-bat-buoc-tu-nhieu-ben-nhu/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0WsxCbnKvuucV8hsw7gKc96YU2JtHuLGunL3rownAtRMj8qcUYcDGkqv6rLbnoMZDl"
 fbId: "849242210537881"
 ---
@@ -12,10 +12,10 @@ Giáo dục bắt buộc từ nhiều bên như bản thân, gia đình, xã h�
 
 Let's fly🚀 0987 765 646
 
-![Giáo dục bắt buộc từ nhiều bên như bản thân, gia đình, xã hội - ảnh 2](/assets/img/blog/giao-duc-bat-buoc-tu-nhieu-ben-nhu/2.webp)
+![Giáo dục bắt buộc từ nhiều bên như bản thân, gia đình, xã hội - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/giao-duc-bat-buoc-tu-nhieu-ben-nhu/2.webp)
 
-![Giáo dục bắt buộc từ nhiều bên như bản thân, gia đình, xã hội - ảnh 3](/assets/img/blog/giao-duc-bat-buoc-tu-nhieu-ben-nhu/3.webp)
+![Giáo dục bắt buộc từ nhiều bên như bản thân, gia đình, xã hội - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/giao-duc-bat-buoc-tu-nhieu-ben-nhu/3.webp)
 
-![Giáo dục bắt buộc từ nhiều bên như bản thân, gia đình, xã hội - ảnh 4](/assets/img/blog/giao-duc-bat-buoc-tu-nhieu-ben-nhu/4.webp)
+![Giáo dục bắt buộc từ nhiều bên như bản thân, gia đình, xã hội - ảnh 4](https://ik.imagekit.io/thaivanloidn/blog/giao-duc-bat-buoc-tu-nhieu-ben-nhu/4.webp)
 
-![Giáo dục bắt buộc từ nhiều bên như bản thân, gia đình, xã hội - ảnh 5](/assets/img/blog/giao-duc-bat-buoc-tu-nhieu-ben-nhu/5.webp)
+![Giáo dục bắt buộc từ nhiều bên như bản thân, gia đình, xã hội - ảnh 5](https://ik.imagekit.io/thaivanloidn/blog/giao-duc-bat-buoc-tu-nhieu-ben-nhu/5.webp)

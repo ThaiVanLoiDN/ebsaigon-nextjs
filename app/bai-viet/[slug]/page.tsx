@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BsCalendar3, BsTelephone } from "react-icons/bs";
 import { formatDate, getAllPosts, getPost, getRelatedPosts } from "@/lib/posts";
-import { CONTACT, SITE_NAME, SITE_URL } from "@/lib/site";
+import { CONTACT, SITE_NAME, SITE_URL, absoluteUrl } from "@/lib/site";
 import PageTitle from "../../components/PageTitle";
 import PostCard from "../../components/PostCard";
 
@@ -53,7 +53,7 @@ export default async function PostPage({ params }: PageProps<"/bai-viet/[slug]">
     headline: post.title,
     description: post.description,
     datePublished: post.date,
-    image: `${SITE_URL}${post.cover}`,
+    image: absoluteUrl(post.cover),
     articleSection: post.category.name,
     inLanguage: "vi",
     mainEntityOfPage: `${SITE_URL}/bai-viet/${post.slug}`,

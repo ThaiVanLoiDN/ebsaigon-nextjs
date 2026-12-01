@@ -3,7 +3,7 @@ title: "Has COVID-19 Put You at Risk of Overstaying Your Visa?"
 description: "Has COVID-19 Put You at Risk of Overstaying Your Visa? As the COVID-19 pandemic continues to impact the United States, travel restrictions and processing…"
 date: 2020-04-28
 category: visa
-cover: /assets/img/blog/has-covid-19-put-you-at-risk-of/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/has-covid-19-put-you-at-risk-of/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid033vVsRwk3WRjoUsnWt1b48TEnRZvrpqED4kxVnky2oF9aMZaPoab7Ck6VuZf8YJ8Cl"
 fbId: "132065515080217"
 ---

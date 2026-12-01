@@ -8,7 +8,7 @@ export default function PostCard({ post }: { post: Post }) {
     <article className="group relative flex h-full flex-col overflow-hidden rounded-[14px] border border-default/10 bg-white transition-all duration-300 hover:-translate-y-2 hover:border-accent/40 hover:shadow-[0_12px_35px_rgb(57_71_87/0.12)]">
       <div className="relative h-[200px] overflow-hidden">
         <Image
-          src={post.cover}
+          src={post.thumb}
           alt={post.title}
           fill
           sizes="(min-width: 992px) 33vw, (min-width: 768px) 50vw, 100vw"

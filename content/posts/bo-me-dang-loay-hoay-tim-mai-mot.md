@@ -3,7 +3,7 @@ title: "Bố mẹ đang loay hoay tìm mãi một chỗ học lý tưởng cho c
 description: "Bố mẹ đang loay hoay tìm mãi một chỗ học lý tưởng cho con??? Không đâu...đừng tưởng bở. Khi nuôi dạy con cái tức là bạn đã đồng tâm học cùng con, chứ không…"
 date: 2022-09-12
 category: tin-tuc
-cover: /assets/img/blog/bo-me-dang-loay-hoay-tim-mai-mot/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/bo-me-dang-loay-hoay-tim-mai-mot/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0tjZ8FPB8LYbdF78wGQTHVMiJWcMTEnNs3jcWQnEwBQFzzYd61MCvbwyS7DFANkRJl"
 fbId: "519369823525123"
 ---

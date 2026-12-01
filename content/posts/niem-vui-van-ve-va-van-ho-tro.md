@@ -3,7 +3,7 @@ title: "Niềm vui vẫn về và vẫn hỗ trợ du học sinh đi Mỹ và c�
 description: "Niềm vui vẫn về và vẫn hỗ trợ du học sinh đi Mỹ và các quốc gia Úc, Canada nhé phụ huynh. Nước Mỹ vẫn là nước thu hút nhân tài và rộng mở với sinh viên quốc tế…"
 date: 2025-05-28
 category: luyen-thi
-cover: /assets/img/blog/niem-vui-van-ve-va-van-ho-tro/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/niem-vui-van-ve-va-van-ho-tro/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0fzCfE5yoSGrvLVzQ3XytWNwVvpJGNBJ3ffA5B7guPNwC8mGmHo26rwztsMdZVUPZl"
 fbId: "1281195780675853"
 ---
@@ -14,4 +14,4 @@ Nước Mỹ vẫn là nước thu hút nhân tài và rộng mở với sinh vi
 
 Ai rồi cũng bay Mỹ với team Tím nhé🇻🇳❤️🇺🇸
 
-![Niềm vui vẫn về và vẫn hỗ trợ du học sinh đi Mỹ và các quốc gia Úc, Canada nhé phụ huynh - ảnh 2](/assets/img/blog/niem-vui-van-ve-va-van-ho-tro/2.webp)
+![Niềm vui vẫn về và vẫn hỗ trợ du học sinh đi Mỹ và các quốc gia Úc, Canada nhé phụ huynh - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/niem-vui-van-ve-va-van-ho-tro/2.webp)

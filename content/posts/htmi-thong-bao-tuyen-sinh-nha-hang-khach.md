@@ -3,7 +3,7 @@ title: "HTMi thông báo tuyển sinh nhà hàng khách sạn tại Thụy Sĩ"
 description: "HTMi thông báo tuyển sinh nhà hàng khách sạn tại Thụy Sĩ. 1. Tình hình dịch bệnh tại Thụy Sỹ đã có dấu hiệu rất khả quan, Thụy Sỹ đã qua đỉnh dịch và đang…"
 date: 2020-04-15
 category: tin-tuc
-cover: /assets/img/blog/htmi-thong-bao-tuyen-sinh-nha-hang-khach/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/htmi-thong-bao-tuyen-sinh-nha-hang-khach/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0eJ8auKsHbcYiwo5fu18RXfFMsmUDcN2dgT7p4AGsmcJjwJnHJHHS2YNhLWzvQpwyl"
 fbId: "127446968875405"
 ---

@@ -3,7 +3,7 @@ title: "DU HỌC MỸ CÓ THẬT SỰ KHÓ KHĂN"
 description: "DU HỌC MỸ CÓ THẬT SỰ KHÓ KHĂN Hành trình Du học Mỹ của một bạn tốt nghiệp phổ thông hoặc đang học phổ thông tưởng chừng rất khó khăn nhưng thực sự lại rất dễ…"
 date: 2022-12-20
 category: visa
-cover: /assets/img/blog/du-hoc-my-co-that-su-kho-khan/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/du-hoc-my-co-that-su-kho-khan/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0eNHHT2YisrWEoxhC9HT9tpEnsbtupzPbhYX7m1PSFRaHiaGB52yrmqA539U1WFH7l"
 fbId: "614221194039985"
 ---

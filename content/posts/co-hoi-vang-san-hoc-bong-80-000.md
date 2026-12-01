@@ -3,7 +3,7 @@ title: "CƠ HỘI VÀNG săn học bổng 80,000 USD trường trung học Mỹ 
 description: "CƠ HỘI VÀNG săn học bổng 80,000 USD trường trung học Mỹ CATS Academy Boston: Thời gian: 14:00 – 17:00 |Thứ 7, 26/09/2026 Địa điểm: Nikko Hotel, 235 Nguyễn Văn…"
 date: 2026-09-18
 category: hoc-bong
-cover: /assets/img/blog/co-hoi-vang-san-hoc-bong-80-000/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/co-hoi-vang-san-hoc-bong-80-000/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02iPmiR7GiJGoBK9J8bBPLLJ731AMcVxjGiubiz2Grvvfm77wg3DXfEmpVWwQtH3Pjl"
 fbId: "1711581864303907"
 ---

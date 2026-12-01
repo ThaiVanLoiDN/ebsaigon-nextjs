@@ -3,7 +3,7 @@ title: "Dayton, Ohio, Mỹ là một trong những đại học đầu tiên d�
 description: "Dayton, Ohio, Mỹ là một trong những đại học đầu tiên dạy về khoa học máy tính và 100% đều có việc làm hoặc chuyển lên Cao học. Nơi đây có quỹ đầu tư dành cho…"
 date: 2023-05-13
 category: hoc-bong
-cover: /assets/img/blog/dayton-ohio-my-la-mot-trong-nhung-dai/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/dayton-ohio-my-la-mot-trong-nhung-dai/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0MrqUQEnZrqpUag5cn7ffmHvCTABpBxXryZAdtkxg6PdCSrihZrL4M8xMxz21AGRwl"
 fbId: "728720095923427"
 ---
@@ -18,6 +18,6 @@ Let's Fly🇻🇳🇺🇸🇨🇦🇦🇺
 
 0987 765 646
 
-![Dayton, Ohio, Mỹ là một trong những đại học đầu tiên dạy về khoa học máy tính và 100% đều… - ảnh 2](/assets/img/blog/dayton-ohio-my-la-mot-trong-nhung-dai/2.webp)
+![Dayton, Ohio, Mỹ là một trong những đại học đầu tiên dạy về khoa học máy tính và 100% đều… - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/dayton-ohio-my-la-mot-trong-nhung-dai/2.webp)
 
-![Dayton, Ohio, Mỹ là một trong những đại học đầu tiên dạy về khoa học máy tính và 100% đều… - ảnh 3](/assets/img/blog/dayton-ohio-my-la-mot-trong-nhung-dai/3.webp)
+![Dayton, Ohio, Mỹ là một trong những đại học đầu tiên dạy về khoa học máy tính và 100% đều… - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/dayton-ohio-my-la-mot-trong-nhung-dai/3.webp)

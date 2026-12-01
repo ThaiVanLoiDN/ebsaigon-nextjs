@@ -3,7 +3,7 @@ title: "Du học New Zealand – Trải nghiệm đáng nhớ"
 description: "Du học New Zealand – Trải nghiệm đáng nhớ Ừ, đáng nhớ lắm đấy bởi việc đi du học đã mang lại cho mình nhiều trải nghiệm hay ho và mới mẻ. Đầu tiên, chắc chắn…"
 date: 2020-06-24
 category: luyen-thi
-cover: /assets/img/blog/du-hoc-new-zealand-trai-nghiem-dang-nho/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/du-hoc-new-zealand-trai-nghiem-dang-nho/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0STRCPiTLAvwQ62nPumbodBMYJ8Nf8jJutcxujBmb8xF7gFwLR989pm2JWXaQZoHxl"
 fbId: "150134696606632"
 ---
@@ -30,6 +30,6 @@ Nhưng mà muốn có cơ hội để nhận được cái ‘sàng khôn’ đ�
 
 Mọi chi tiết về IELTS vui lòng liên hệ Ms. Hoa: 098 456 6068
 
-![Du học New Zealand – Trải nghiệm đáng nhớ - ảnh 2](/assets/img/blog/du-hoc-new-zealand-trai-nghiem-dang-nho/2.webp)
+![Du học New Zealand – Trải nghiệm đáng nhớ - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/du-hoc-new-zealand-trai-nghiem-dang-nho/2.webp)
 
-![Du học New Zealand – Trải nghiệm đáng nhớ - ảnh 3](/assets/img/blog/du-hoc-new-zealand-trai-nghiem-dang-nho/3.webp)
+![Du học New Zealand – Trải nghiệm đáng nhớ - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/du-hoc-new-zealand-trai-nghiem-dang-nho/3.webp)

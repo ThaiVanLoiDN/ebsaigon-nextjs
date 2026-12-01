@@ -3,7 +3,7 @@ title: "Ngày 6 đoàn hè CATS Boston do cô Hạnh Clara dẫn đoàn đã kh�
 description: "Ngày 6 đoàn hè CATS Boston do cô Hạnh Clara dẫn đoàn đã khám phá New York, một thành phố không ngủ và nhiều biểu tượng của thế giới Các bạn học sinh đã cùng…"
 date: 2025-07-20
 category: du-hoc-my
-cover: /assets/img/blog/ngay-6-doan-he-cats-boston-do-co/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/ngay-6-doan-he-cats-boston-do-co/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0t4M8PPawDNkJqJeY4ByeTfkBKHaA3fNj7gYiMNNrqUmUoowKkPSq6b6Lj29VeFzxl"
 fbId: "1325179309610833"
 ---
@@ -24,10 +24,10 @@ Trường trung học CATS Boston có thành tích 4 năm liên tiếp học sin
 
 • 2025: 1 học sinh quốc tế vào Stanford (#4 US News ranking)
 
-![Ngày 6 đoàn hè CATS Boston do cô Hạnh Clara dẫn đoàn đã khám phá New York, một thành phố… - ảnh 2](/assets/img/blog/ngay-6-doan-he-cats-boston-do-co/2.webp)
+![Ngày 6 đoàn hè CATS Boston do cô Hạnh Clara dẫn đoàn đã khám phá New York, một thành phố… - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/ngay-6-doan-he-cats-boston-do-co/2.webp)
 
-![Ngày 6 đoàn hè CATS Boston do cô Hạnh Clara dẫn đoàn đã khám phá New York, một thành phố… - ảnh 3](/assets/img/blog/ngay-6-doan-he-cats-boston-do-co/3.webp)
+![Ngày 6 đoàn hè CATS Boston do cô Hạnh Clara dẫn đoàn đã khám phá New York, một thành phố… - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/ngay-6-doan-he-cats-boston-do-co/3.webp)
 
-![Ngày 6 đoàn hè CATS Boston do cô Hạnh Clara dẫn đoàn đã khám phá New York, một thành phố… - ảnh 4](/assets/img/blog/ngay-6-doan-he-cats-boston-do-co/4.webp)
+![Ngày 6 đoàn hè CATS Boston do cô Hạnh Clara dẫn đoàn đã khám phá New York, một thành phố… - ảnh 4](https://ik.imagekit.io/thaivanloidn/blog/ngay-6-doan-he-cats-boston-do-co/4.webp)
 
-![Ngày 6 đoàn hè CATS Boston do cô Hạnh Clara dẫn đoàn đã khám phá New York, một thành phố… - ảnh 5](/assets/img/blog/ngay-6-doan-he-cats-boston-do-co/5.webp)
+![Ngày 6 đoàn hè CATS Boston do cô Hạnh Clara dẫn đoàn đã khám phá New York, một thành phố… - ảnh 5](https://ik.imagekit.io/thaivanloidn/blog/ngay-6-doan-he-cats-boston-do-co/5.webp)

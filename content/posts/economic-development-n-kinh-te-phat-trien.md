@@ -3,7 +3,7 @@ title: "Economic development (n) Kinh tế phát triển"
 description: "Economic development (n) Kinh tế phát triển Sustainable develpoment (n) Phát triển bền vững Economic growth (n) Tăng trưởng kinh tế Ubarnization (n) Đô thị hóa…"
 date: 2020-03-11
 category: tin-tuc
-cover: /assets/img/blog/economic-development-n-kinh-te-phat-trien/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/economic-development-n-kinh-te-phat-trien/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02B2LAtfPRfSSaPdJjJmY6sgGCxsBaQE1f2wC9cDH3Lcm6ZPDexkE97NG5EFHu31tNl"
 fbId: "108689347417834"
 ---

@@ -3,7 +3,7 @@ title: "Ngày 10 đoàn hè CATS Boston – Khám phá Viện Công nghệ MIT &
 description: "Ngày 10 đoàn hè CATS Boston – Khám phá Viện Công nghệ MIT & rộn ràng đêm hội Halloween Sau những buổi học sôi nổi và hoạt động ngoại khóa thú vị, ngày thứ 10…"
 date: 2025-07-24
 category: du-hoc-my
-cover: /assets/img/blog/ngay-10-doan-he-cats-boston-kham-pha/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/ngay-10-doan-he-cats-boston-kham-pha/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02F9ihzumQecLtRviVw6Wack5mamw9zXJCSmp2nHG2ZfoLK8DvAdBJFEzoBka4VLbfl"
 fbId: "1328375452624552"
 ---
@@ -18,10 +18,10 @@ Viện Công nghệ Massachusetts – Massachusetts Institute of Technology (MIT
 
 Trong chuyến tham quan, các bạn học sinh đã có dịp chiêm ngưỡng kiến trúc độc đáo của khuôn viên MIT, tìm hiểu về các ngành học nổi bật như Khoa học máy tính, Kỹ thuật, Kinh tế, và Trí tuệ nhân tạo – cũng như nghe giới thiệu về môi trường học thuật đầy thách thức nhưng cũng tràn đầy cảm hứng tại đây.
 
-![Ngày 10 đoàn hè CATS Boston – Khám phá Viện Công nghệ MIT & rộn ràng đêm hội Halloween - ảnh 2](/assets/img/blog/ngay-10-doan-he-cats-boston-kham-pha/2.webp)
+![Ngày 10 đoàn hè CATS Boston – Khám phá Viện Công nghệ MIT & rộn ràng đêm hội Halloween - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/ngay-10-doan-he-cats-boston-kham-pha/2.webp)
 
-![Ngày 10 đoàn hè CATS Boston – Khám phá Viện Công nghệ MIT & rộn ràng đêm hội Halloween - ảnh 3](/assets/img/blog/ngay-10-doan-he-cats-boston-kham-pha/3.webp)
+![Ngày 10 đoàn hè CATS Boston – Khám phá Viện Công nghệ MIT & rộn ràng đêm hội Halloween - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/ngay-10-doan-he-cats-boston-kham-pha/3.webp)
 
-![Ngày 10 đoàn hè CATS Boston – Khám phá Viện Công nghệ MIT & rộn ràng đêm hội Halloween - ảnh 4](/assets/img/blog/ngay-10-doan-he-cats-boston-kham-pha/4.webp)
+![Ngày 10 đoàn hè CATS Boston – Khám phá Viện Công nghệ MIT & rộn ràng đêm hội Halloween - ảnh 4](https://ik.imagekit.io/thaivanloidn/blog/ngay-10-doan-he-cats-boston-kham-pha/4.webp)
 
-![Ngày 10 đoàn hè CATS Boston – Khám phá Viện Công nghệ MIT & rộn ràng đêm hội Halloween - ảnh 5](/assets/img/blog/ngay-10-doan-he-cats-boston-kham-pha/5.webp)
+![Ngày 10 đoàn hè CATS Boston – Khám phá Viện Công nghệ MIT & rộn ràng đêm hội Halloween - ảnh 5](https://ik.imagekit.io/thaivanloidn/blog/ngay-10-doan-he-cats-boston-kham-pha/5.webp)

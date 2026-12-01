@@ -3,7 +3,7 @@ title: "Chinh phục IELTS tại Atlantic University"
 description: "Chinh phục IELTS tại Atlantic University Nếu các bạn học viên muốn một trường Đại học cung cấp đầy đủ thông tin và chương trình thì Atlantic University được…"
 date: 2020-04-28
 category: luyen-thi
-cover: /assets/img/blog/chinh-phuc-ielts-tai-atlantic-university/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/chinh-phuc-ielts-tai-atlantic-university/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02M3sgtdiDPa1kyBNXFknzdvhSXMuJtYnjEnkfL8hgc66WUAjZJoALqXBtBuK9NWNkl"
 fbId: "132125985074170"
 ---
@@ -16,6 +16,6 @@ Muốn vậy học viên phải có bằng IELTS 6.5 để được đăng ký c
 
 Mọi chi tiết học IELTS liên hệ: 036 456 0927
 
-![Chinh phục IELTS tại Atlantic University - ảnh 2](/assets/img/blog/chinh-phuc-ielts-tai-atlantic-university/2.webp)
+![Chinh phục IELTS tại Atlantic University - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/chinh-phuc-ielts-tai-atlantic-university/2.webp)
 
-![Chinh phục IELTS tại Atlantic University - ảnh 3](/assets/img/blog/chinh-phuc-ielts-tai-atlantic-university/3.webp)
+![Chinh phục IELTS tại Atlantic University - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/chinh-phuc-ielts-tai-atlantic-university/3.webp)

@@ -3,7 +3,7 @@ title: "KINGSWAY ACADEMY – NHỮNG ĐIỂM NỔI BẬT"
 description: "KINGSWAY ACADEMY – NHỮNG ĐIỂM NỔI BẬT Cánh cổng dẫn tới các trường đại học hàng đầu tại Canada! Trường trung học nội trú quốc tế tại Canada, cung cấp bằng Tú…"
 date: 2025-06-07
 category: hoc-bong
-cover: /assets/img/blog/kingsway-academy-nhung-diem-noi-bat/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/kingsway-academy-nhung-diem-noi-bat/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02BsNCLRd8fFJVJuZi6Hp7nuxotjfmtW6TpmJsuTUmWT47XJtrAKN4BqADREcUXYycl"
 fbId: "1289289966533101"
 ---
@@ -34,6 +34,6 @@ Cánh cổng dẫn tới các trường đại học hàng đầu tại Canada!
 
 📩 Liên hệ ngay với chúng tôi để được tư vấn chương trình học và cơ hội học bổng tại Kingsway Academy!
 
-![KINGSWAY ACADEMY – NHỮNG ĐIỂM NỔI BẬT - ảnh 2](/assets/img/blog/kingsway-academy-nhung-diem-noi-bat/2.webp)
+![KINGSWAY ACADEMY – NHỮNG ĐIỂM NỔI BẬT - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/kingsway-academy-nhung-diem-noi-bat/2.webp)
 
-![KINGSWAY ACADEMY – NHỮNG ĐIỂM NỔI BẬT - ảnh 3](/assets/img/blog/kingsway-academy-nhung-diem-noi-bat/3.webp)
+![KINGSWAY ACADEMY – NHỮNG ĐIỂM NỔI BẬT - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/kingsway-academy-nhung-diem-noi-bat/3.webp)

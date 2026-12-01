@@ -3,7 +3,7 @@ title: "lung cancer / lʌŋ ˈkænsər /: bệnh ung thư phổi"
 description: "lung cancer / lʌŋ ˈkænsər /: bệnh ung thư phổi measles / ˈmiːzlz /: bệnh sởi Smallpox / ˈsmɔːlpɑːks /: bệnh đậu mùa mumps / mʌmps /: bệnh quai bị rheumatism /…"
 date: 2020-03-11
 category: tin-tuc
-cover: /assets/img/blog/lung-cancer-l-k-ns-r-benh-ung/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/lung-cancer-l-k-ns-r-benh-ung/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0Zzodxdop8ZpYp9trhjKpWS7iy2K5swRGfHXFiBwh5wh5cUspeYntbo1ZQedyuXsql"
 fbId: "108696340750468"
 ---

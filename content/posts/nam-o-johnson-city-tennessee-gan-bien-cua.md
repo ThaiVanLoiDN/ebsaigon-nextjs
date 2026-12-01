@@ -3,7 +3,7 @@ title: "Nằm ở Johnson City, Tennessee gần biên của Virginia và North C
 description: "Nằm ở Johnson City, Tennessee gần biên của Virginia và North Carolina. Với khí hậu và cảnh quan đẹp thì rất thích hợp cho hv học và tham quan cũng như chơi…"
 date: 2022-09-20
 category: hoc-bong
-cover: /assets/img/blog/nam-o-johnson-city-tennessee-gan-bien-cua/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/nam-o-johnson-city-tennessee-gan-bien-cua/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02Hi2WQu4FXzmbdbLW8HF4748myinCoKYw7W4BwzBndWms9yU9oysJpVLRkWBPY1QHl"
 fbId: "526074752854630"
 ---
@@ -12,8 +12,8 @@ Nằm ở Johnson City, Tennessee 🇺🇲🇺🇲🇺🇲gần biên của Virg
 
 ☎️0987 765 646
 
-![Nằm ở Johnson City, Tennessee gần biên của Virginia và North Carolina - ảnh 2](/assets/img/blog/nam-o-johnson-city-tennessee-gan-bien-cua/2.webp)
+![Nằm ở Johnson City, Tennessee gần biên của Virginia và North Carolina - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/nam-o-johnson-city-tennessee-gan-bien-cua/2.webp)
 
-![Nằm ở Johnson City, Tennessee gần biên của Virginia và North Carolina - ảnh 3](/assets/img/blog/nam-o-johnson-city-tennessee-gan-bien-cua/3.webp)
+![Nằm ở Johnson City, Tennessee gần biên của Virginia và North Carolina - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/nam-o-johnson-city-tennessee-gan-bien-cua/3.webp)
 
-![Nằm ở Johnson City, Tennessee gần biên của Virginia và North Carolina - ảnh 4](/assets/img/blog/nam-o-johnson-city-tennessee-gan-bien-cua/4.webp)
+![Nằm ở Johnson City, Tennessee gần biên của Virginia và North Carolina - ảnh 4](https://ik.imagekit.io/thaivanloidn/blog/nam-o-johnson-city-tennessee-gan-bien-cua/4.webp)

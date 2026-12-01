@@ -92,7 +92,7 @@ export default function Header() {
         <div className="flex items-center justify-between py-[18px]">
           <Link href="/" className="flex items-center" title="Trang chủ EBS">
             <Image
-              src="/assets/img/logo.png"
+              src="/assets/img/logo-sm.png"
               alt="Logo EBS Sài Gòn - Tư vấn du học"
               width={42}
               height={42}

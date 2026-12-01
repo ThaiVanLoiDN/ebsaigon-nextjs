@@ -3,7 +3,7 @@ title: "IELTS giới thiệu cho học viên các phần mềm học online mùa
 description: "IELTS giới thiệu cho học viên các phần mềm học online mùa dzịt nCovid-19 1. Zoom Nền tảng Zoom khá tốt, tương tác 2 chiều cả bằng âm thanh lẫn chat. Người tạo…"
 date: 2020-04-04
 category: luyen-thi
-cover: /assets/img/blog/ielts-gioi-thieu-cho-hoc-vien-cac-phan/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/ielts-gioi-thieu-cho-hoc-vien-cac-phan/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02pPH6VzqaNQMQt7AUinePQfN6c9NBNuAHzh63EdAgZvBHJZpX5TxkdnNBpvJoVLn1l"
 fbId: "123292729290829"
 ---

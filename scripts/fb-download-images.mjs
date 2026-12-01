@@ -9,7 +9,14 @@
  * `localImages` back into data.json. Files that already exist are skipped, so it
  * is safe to run again. Run it right after exporting: fbcdn links expire.
  *
- * Needs `cwebp` (brew install webp).
+ * Images are stored at most MAX_SIDE px on their longest side (the post page shows them at
+ * up to 800px, so this covers retina screens), plus thumb.webp of the first image for post
+ * cards. Existing images larger than that are shrunk in place when the script runs again.
+ * The site serves these files as-is from ImageKit (upload public/assets/img/blog/<slug>/ by
+ * hand, keeping the layout), so their size is what visitors get. Posts already done whose
+ * folder was removed after uploading are skipped.
+ *
+ * Needs ImageMagick (brew install imagemagick).
  */
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -22,6 +29,19 @@ const dataPath = path.resolve(process.argv[2] || path.join(root, "content/raw_po
 const outRoot = path.join(root, "public/assets/img/blog");
 const webRoot = "/assets/img/blog";
 const MAX_WORDS = 8;
+const MAX_SIDE = 1600;
+const THUMB_SIDE = 720;
+const QUALITY = "80";
+
+const magick = (...args) => execFileSync("magick", args, { stdio: "pipe" });
+// "1600x1600>" only shrinks; smaller images are left as they are.
+const toWebp = (src, dest, side, quality = QUALITY) =>
+  magick(src, "-auto-orient", "-resize", `${side}x${side}>`, "-strip", "-quality", quality, dest);
+const longestSide = (file) =>
+  Math.max(...String(magick("identify", "-format", "%w %h", file)).split(" ").map(Number));
+
+let shrunk = 0;
+let thumbs = 0;
 
 const slugify = (text) =>
   text
@@ -60,6 +80,12 @@ for (const [i, post] of posts.entries()) {
   }
 
   const dir = path.join(outRoot, post.slug);
+  // Done earlier and its folder since moved to the image CDN (lib/site.ts IMAGE_CDN):
+  // leave it alone; the Facebook links have expired anyway.
+  if (post.localImages?.length === post.images.length && !existsSync(dir)) {
+    skipped += post.images.length;
+    continue;
+  }
   mkdirSync(dir, { recursive: true });
   const local = [];
 
@@ -67,6 +93,10 @@ for (const [i, post] of posts.entries()) {
     const name = `${j + 1}.webp`;
     const dest = path.join(dir, name);
     if (existsSync(dest)) {
+      if (longestSide(dest) > MAX_SIDE) {
+        toWebp(dest, dest, MAX_SIDE);
+        shrunk++;
+      }
       skipped++;
       local.push(`${webRoot}/${post.slug}/${name}`);
       continue;
@@ -76,12 +106,7 @@ for (const [i, post] of posts.entries()) {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const src = path.join(tmp, `${post.slug}-${j}`);
       writeFileSync(src, Buffer.from(await res.arrayBuffer()));
-      try {
-        execFileSync("cwebp", ["-quiet", "-q", "80", src, "-o", dest], { stdio: "pipe" });
-      } catch {
-        // cwebp reads only jpg/png/tiff/webp; some links serve avif/gif.
-        execFileSync("magick", [src, "-quality", "80", dest], { stdio: "pipe" });
-      }
+      toWebp(src, dest, MAX_SIDE);
       rmSync(src);
       local.push(`${webRoot}/${post.slug}/${name}`);
       saved++;
@@ -93,9 +118,19 @@ for (const [i, post] of posts.entries()) {
   }
 
   post.localImages = local;
+
+  // Small copy of the cover for post cards.
+  const cover = path.join(dir, "1.webp");
+  const thumb = path.join(dir, "thumb.webp");
+  if (existsSync(cover) && !existsSync(thumb)) {
+    toWebp(cover, thumb, THUMB_SIDE, "75");
+    thumbs++;
+  }
 }
 
 rmSync(tmp, { recursive: true, force: true });
 writeFileSync(dataPath, JSON.stringify(posts, null, 2) + "\n");
-console.log(`\nDone: ${saved} saved, ${skipped} already there, ${failed} failed → ${dataPath}`);
+console.log(
+  `\nDone: ${saved} saved, ${skipped} already there (${shrunk} shrunk), ${thumbs} thumbs, ${failed} failed → ${dataPath}`,
+);
 if (failed) process.exitCode = 1;

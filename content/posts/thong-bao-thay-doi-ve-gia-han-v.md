@@ -3,7 +3,7 @@ title: "Thông báo thay đổi về gia hạn V.isa Mỹ cho đương đơn dư
 description: "Thông báo thay đổi về gia hạn V.isa Mỹ cho đương đơn dưới 18 tuổi, trên 79 tuổi và v.isa du học F1. Sau ngày 24/8 thủ tục gia hạn v.isa Mỹ diện du lịch B1/B2…"
 date: 2025-08-26
 category: visa
-cover: /assets/img/blog/thong-bao-thay-doi-ve-gia-han-v/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/thong-bao-thay-doi-ve-gia-han-v/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0AsbVjfucpo8i1XBhZcrEyAM3NuuRkEcGaJgwYGpdjuLhDB94ZLk5piNDie6YWLz1l"
 fbId: "1358103479651749"
 ---
@@ -16,4 +16,4 @@ Sau ngày 24/8 thủ tục gia hạn v.isa Mỹ diện du lịch B1/B2 với đ�
 
 Do đó ba mẹ hãy chuẩn bị lịch hẹn phỏng vấn và lý do đến Mỹ trong tương lai nhé❤️
 
-![Thông báo thay đổi về gia hạn V.isa Mỹ cho đương đơn dưới 18 tuổi, trên 79 tuổi và v.isa du học F1 - ảnh 2](/assets/img/blog/thong-bao-thay-doi-ve-gia-han-v/2.webp)
+![Thông báo thay đổi về gia hạn V.isa Mỹ cho đương đơn dưới 18 tuổi, trên 79 tuổi và v.isa du học F1 - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/thong-bao-thay-doi-ve-gia-han-v/2.webp)

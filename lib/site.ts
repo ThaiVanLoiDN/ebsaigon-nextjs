@@ -8,6 +8,16 @@ import {
 export const SITE_URL = "https://ebsaigon.com";
 export const SITE_NAME = "EBS Sài Gòn";
 
+// Blog images live on ImageKit, mirroring the local folder public/assets/img/blog/<slug>/…
+// Change this one line to move them elsewhere (then run scripts/fb-to-posts.mjs --force,
+// or replace the prefix in content/posts/*.md).
+export const IMAGE_CDN = "https://ik.imagekit.io/thaivanloidn";
+
+// Absolute URL for a site path or an already-absolute image URL (JSON-LD needs absolute).
+export function absoluteUrl(src: string) {
+  return /^https?:\/\//.test(src) ? src : `${SITE_URL}${src}`;
+}
+
 export const SERVICES = [
   {
     icon: BsGlobeAmericas,

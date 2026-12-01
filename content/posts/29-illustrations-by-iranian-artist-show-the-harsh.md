@@ -3,7 +3,7 @@ title: "29 Illustrations By Iranian Artist Show The Harsh Reality Of Doctors Dur
 description: "29 Illustrations By Iranian Artist Show The Harsh Reality Of Doctors During Coronavirus Outbreak Soure…"
 date: 2020-04-07
 category: du-hoc-my
-cover: /assets/img/blog/29-illustrations-by-iranian-artist-show-the-harsh/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/29-illustrations-by-iranian-artist-show-the-harsh/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02oqPWipTPHeAHG364CXBt3ei2e7KLLChdKWkyhFrtMHykRPwgQMyw78gEtQTypqTfl"
 fbId: "124247835861985"
 ---
@@ -50,10 +50,10 @@ illustrations by iranian artist show the harsh reality of doctors during coronav
 
 Sanitation workers are also vulnerable.
 
-![29 Illustrations By Iranian Artist Show The Harsh Reality Of Doctors During Coronavirus Outbreak - ảnh 2](/assets/img/blog/29-illustrations-by-iranian-artist-show-the-harsh/2.webp)
+![29 Illustrations By Iranian Artist Show The Harsh Reality Of Doctors During Coronavirus Outbreak - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/29-illustrations-by-iranian-artist-show-the-harsh/2.webp)
 
-![29 Illustrations By Iranian Artist Show The Harsh Reality Of Doctors During Coronavirus Outbreak - ảnh 3](/assets/img/blog/29-illustrations-by-iranian-artist-show-the-harsh/3.webp)
+![29 Illustrations By Iranian Artist Show The Harsh Reality Of Doctors During Coronavirus Outbreak - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/29-illustrations-by-iranian-artist-show-the-harsh/3.webp)
 
-![29 Illustrations By Iranian Artist Show The Harsh Reality Of Doctors During Coronavirus Outbreak - ảnh 4](/assets/img/blog/29-illustrations-by-iranian-artist-show-the-harsh/4.webp)
+![29 Illustrations By Iranian Artist Show The Harsh Reality Of Doctors During Coronavirus Outbreak - ảnh 4](https://ik.imagekit.io/thaivanloidn/blog/29-illustrations-by-iranian-artist-show-the-harsh/4.webp)
 
-![29 Illustrations By Iranian Artist Show The Harsh Reality Of Doctors During Coronavirus Outbreak - ảnh 5](/assets/img/blog/29-illustrations-by-iranian-artist-show-the-harsh/5.webp)
+![29 Illustrations By Iranian Artist Show The Harsh Reality Of Doctors During Coronavirus Outbreak - ảnh 5](https://ik.imagekit.io/thaivanloidn/blog/29-illustrations-by-iranian-artist-show-the-harsh/5.webp)

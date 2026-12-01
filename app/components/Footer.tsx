@@ -18,7 +18,7 @@ export default function Footer() {
               title="Trang chủ EBS"
             >
               <Image
-                src="/assets/img/logo.png"
+                src="/assets/img/logo-sm.png"
                 alt="Logo EBS Sài Gòn"
                 width={40}
                 height={40}

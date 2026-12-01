@@ -3,7 +3,7 @@ title: "8 BƯỚC SĂN HỌC BỔNG DU HỌC MỸ 2023 CÙNG EBS"
 description: "8 BƯỚC SĂN HỌC BỔNG DU HỌC MỸ 2023 CÙNG EBS Tư vấn chương trình và bí kíp “lấy” học bổng du học giá trị cao tại Mỹ từ các chuyên gia tư vấn có kinh nghiệm tại…"
 date: 2022-12-02
 category: visa
-cover: /assets/img/blog/8-buoc-san-hoc-bong-du-hoc-my/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/8-buoc-san-hoc-bong-du-hoc-my/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid0Y2GQeBF3ANAvzb8Qj25Gfd1KQsN2eW9yzrP76nwLHSXvWs6gQRS6mhsWZeNejdql"
 fbId: "595926865869418"
 ---
@@ -46,10 +46,10 @@ Du học EBS Sài Gòn
 
 📧 E-mail: saigonewyork@gmail.com
 
-![8 BƯỚC SĂN HỌC BỔNG DU HỌC MỸ 2023 CÙNG EBS - ảnh 2](/assets/img/blog/8-buoc-san-hoc-bong-du-hoc-my/2.webp)
+![8 BƯỚC SĂN HỌC BỔNG DU HỌC MỸ 2023 CÙNG EBS - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/8-buoc-san-hoc-bong-du-hoc-my/2.webp)
 
-![8 BƯỚC SĂN HỌC BỔNG DU HỌC MỸ 2023 CÙNG EBS - ảnh 3](/assets/img/blog/8-buoc-san-hoc-bong-du-hoc-my/3.webp)
+![8 BƯỚC SĂN HỌC BỔNG DU HỌC MỸ 2023 CÙNG EBS - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/8-buoc-san-hoc-bong-du-hoc-my/3.webp)
 
-![8 BƯỚC SĂN HỌC BỔNG DU HỌC MỸ 2023 CÙNG EBS - ảnh 4](/assets/img/blog/8-buoc-san-hoc-bong-du-hoc-my/4.webp)
+![8 BƯỚC SĂN HỌC BỔNG DU HỌC MỸ 2023 CÙNG EBS - ảnh 4](https://ik.imagekit.io/thaivanloidn/blog/8-buoc-san-hoc-bong-du-hoc-my/4.webp)
 
-![8 BƯỚC SĂN HỌC BỔNG DU HỌC MỸ 2023 CÙNG EBS - ảnh 5](/assets/img/blog/8-buoc-san-hoc-bong-du-hoc-my/5.webp)
+![8 BƯỚC SĂN HỌC BỔNG DU HỌC MỸ 2023 CÙNG EBS - ảnh 5](https://ik.imagekit.io/thaivanloidn/blog/8-buoc-san-hoc-bong-du-hoc-my/5.webp)

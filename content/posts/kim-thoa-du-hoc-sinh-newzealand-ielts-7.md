@@ -3,7 +3,7 @@ title: "Kim Thoa - Du học sinh NewZealand - IELTS 7.5"
 description: "Kim Thoa - Du học sinh NewZealand - IELTS 7.5 Victoria University of Wellington được thành lập vào năm 1897, là một trong những ngôi trường lâu đời nhất và…"
 date: 2020-05-30
 category: luyen-thi
-cover: /assets/img/blog/kim-thoa-du-hoc-sinh-newzealand-ielts-7/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/kim-thoa-du-hoc-sinh-newzealand-ielts-7/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02mW5TRiLd3CMQZyqzKRQAqbXUYLJDPFsVJe26qfBL1SCeXpMRVmwi81adDwhmA4AXl"
 fbId: "142409090712526"
 ---
@@ -22,8 +22,8 @@ Trong quá trình học tập ở trường Đại học Victoria of Wellington,
 
 Ngoài ra, sinh viên quốc tế còn được trường hỗ trợ rất nhiều trong việc tư vấn học tập, hỗ trợ tài chính, chăm sóc sức khỏe, giới thiệu việc làm, ...
 
-![Kim Thoa - Du học sinh NewZealand - IELTS 7.5 - ảnh 2](/assets/img/blog/kim-thoa-du-hoc-sinh-newzealand-ielts-7/2.webp)
+![Kim Thoa - Du học sinh NewZealand - IELTS 7.5 - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/kim-thoa-du-hoc-sinh-newzealand-ielts-7/2.webp)
 
-![Kim Thoa - Du học sinh NewZealand - IELTS 7.5 - ảnh 3](/assets/img/blog/kim-thoa-du-hoc-sinh-newzealand-ielts-7/3.webp)
+![Kim Thoa - Du học sinh NewZealand - IELTS 7.5 - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/kim-thoa-du-hoc-sinh-newzealand-ielts-7/3.webp)
 
-![Kim Thoa - Du học sinh NewZealand - IELTS 7.5 - ảnh 4](/assets/img/blog/kim-thoa-du-hoc-sinh-newzealand-ielts-7/4.webp)
+![Kim Thoa - Du học sinh NewZealand - IELTS 7.5 - ảnh 4](https://ik.imagekit.io/thaivanloidn/blog/kim-thoa-du-hoc-sinh-newzealand-ielts-7/4.webp)

@@ -3,7 +3,7 @@ title: "MUỐN NÓI TỐT HÃY NGHE NHIỀU"
 description: "MUỐN NÓI TỐT HÃY NGHE NHIỀU Một điều hiển nhiên là trước khi nói được, bạn cần nghe được. Nghe càng giỏi, khả năng nói của bạn càng có xu hướng tốt hơn…"
 date: 2020-05-21
 category: tin-tuc
-cover: /assets/img/blog/muon-noi-tot-hay-nghe-nhieu/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/muon-noi-tot-hay-nghe-nhieu/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02ZdwkNhkhP1KPKnTepYug2RPGAteaEuCfifHyNksqAM6tMULPHBfmAsP59nQJMuYJl"
 fbId: "139715160981919"
 ---
@@ -42,8 +42,8 @@ Một điều hiển nhiên là trước khi nói được, bạn cần nghe đ�
 
 👇 Hoặc để lại Số điện thoại bên dưới để chúng tôi giúp đỡ bạn 👇
 
-![MUỐN NÓI TỐT HÃY NGHE NHIỀU - ảnh 2](/assets/img/blog/muon-noi-tot-hay-nghe-nhieu/2.webp)
+![MUỐN NÓI TỐT HÃY NGHE NHIỀU - ảnh 2](https://ik.imagekit.io/thaivanloidn/blog/muon-noi-tot-hay-nghe-nhieu/2.webp)
 
-![MUỐN NÓI TỐT HÃY NGHE NHIỀU - ảnh 3](/assets/img/blog/muon-noi-tot-hay-nghe-nhieu/3.webp)
+![MUỐN NÓI TỐT HÃY NGHE NHIỀU - ảnh 3](https://ik.imagekit.io/thaivanloidn/blog/muon-noi-tot-hay-nghe-nhieu/3.webp)
 
-![MUỐN NÓI TỐT HÃY NGHE NHIỀU - ảnh 4](/assets/img/blog/muon-noi-tot-hay-nghe-nhieu/4.webp)
+![MUỐN NÓI TỐT HÃY NGHE NHIỀU - ảnh 4](https://ik.imagekit.io/thaivanloidn/blog/muon-noi-tot-hay-nghe-nhieu/4.webp)

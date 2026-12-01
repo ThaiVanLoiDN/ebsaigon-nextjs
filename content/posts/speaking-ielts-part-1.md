@@ -3,7 +3,7 @@ title: "Speaking IELTS - part 1"
 description: "Speaking IELTS - part 1 The examiner will ask you to confirm your identity. He or she will then ask general questions on familiar topics such as home, family…"
 date: 2020-04-07
 category: luyen-thi
-cover: /assets/img/blog/speaking-ielts-part-1/1.webp
+cover: https://ik.imagekit.io/thaivanloidn/blog/speaking-ielts-part-1/1.webp
 source: "https://www.facebook.com/dayIELTS/posts/pfbid02QnmP98cd8aPaAX4PXFFY2kecSVeqmGAb6xEYSbSDEz92hbTaK592ECfzhY5fkYoEl"
 fbId: "124271579192944"
 ---
